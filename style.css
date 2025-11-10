@@ -1,0 +1,46 @@
+@font-face {
+  font-display: swap;
+  /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: "Lexend";
+  font-style: normal;
+  font-weight: 400;
+  src: url("../fonts/lexend-v26-latin-regular.woff2") format("woff2");
+  /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+@font-face {
+  font-display: swap;
+  font-family: "khmer mn";
+  font-style: normal;
+  font-weight: 400;
+  src: url("fonts/khmer-mn.ttf") format("ttf");
+}
+
+body {
+  background-color: rgb(25, 0, 65);
+  font-family: "Courier New", Courier, monospace;
+  color: white;
+}
+
+h1 {
+  font-size: 70px;
+  font-family: "Lexend", Geneva, Verdana, sans-serif;
+}
+
+h2 {
+  font-size: 50px;
+  font-family: "Lexend", Geneva, Verdana, sans-serif;
+}
+
+button {
+  font-family: "khmer mn", Times, serif;
+  font-size: 30px;
+  background-color: #ffe713;
+  border-radius: 15%;
+}
+
+h3 {
+  text-align: right;
+  bottom: 10px;
+  font-size: 30px;
+}

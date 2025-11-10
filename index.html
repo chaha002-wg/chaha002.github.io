@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>jernbane</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <h3>penger: <span id="penger">505</span>kr</h3>
+    <h1 id="overskrift">Togspill</h1>
+    <h2>Toglinjer: <span id="visertoglinjer">test</span></h2>
+    <h2>Antall spor: <span id="antallSporTekst">test</span></h2>
+    <button onclick="bygg()">Bygg spor (10 kr)</button>
+    <button onclick="oppgrader()">Bygge tog (50 kr)</button>
+    <h2>Antall tog: <span id="antalltogtekst">test</span></h2>
+    <button onclick="lag()">lag</button>
+    <button>Oppgrader</button>
+
+    <main>
+      <script>
+        let penger = 0;
+
+        setInterval(() => {
+          penger += 5;
+          document.getElementById("penger").textContent = penger;
+        }, 1000);
+      </script>
+
+      <script src="program.js"></script>
+    </main>
+
+    <script src="program.js"></script>
+  </body>
+</html>
